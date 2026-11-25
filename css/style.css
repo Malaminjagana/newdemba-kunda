@@ -514,6 +514,7 @@ h4, h5, h6, .h4, .h5, .h6 {
 .timeline-branch-right:focus-visible { transform: translateX(1.35rem); }
 
 .timeline-modal-content { border: 0; border-top: 5px solid var(--bs-primary); border-radius: 0; }
+.timeline-modal-description { white-space: pre-line; }
 .timeline-media-placeholder { display: grid; min-height: 11rem; place-items: center; border: 2px dashed rgba(31, 38, 31, .35); background: var(--heritage-cream); color: var(--heritage-olive); font-weight: 700; letter-spacing: .04em; }
 .timeline-video-placeholder { min-height: 9rem; background: #e9f0ea; }
 .timeline-detail-block { height: 100%; padding: 1.25rem; background: #f8f9fa; border-left: 4px solid var(--bs-primary); }
