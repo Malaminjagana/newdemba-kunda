@@ -154,7 +154,7 @@ museumCollections.families.records = museumCollections.families.records.map(func
         'compound-078': { name: "KURUBALLY KUNDA BILAL TENEH'S FAMILY", image: "img/families/KURUBALLY KUNDA_BILAL TENEH'S FAMILY.webp", video: "img/families/KUNDA_BILAL TENEH'S FAMILY.mp4" },
         'compound-075': { name: "KURUBALLY KUNDA DANDA KURUBALLY'S FAMILY", image: "img/families/KURUBALLY KUNDA_DANDA KURUBALLY'S FAMILY.webp", video: "img/families/KURUBALLY KUNDA DANDA KURUBALLY'S FAMILY.mp4" },
         'compound-026': { name: 'Fayinkeh Kunda', image: 'img/families/fayinkeh_kunda.webp', video: 'img/families/fayinkeh_kunda.mp4' },
-        'compound-028': { name: "Jallow Kunda — Sainy Jallow's Family", image: "img/families/%20JALLOW KUNDA _SAINY JALLOW'S FAMILY.webp", video: "img/families/%20JALLOW KUNDA _SAINY JALLOW'S FAMILY.mp4" },
+        'compound-028': { name: "Jallow Kunda Sainy Jallow's Family", image: "img/families/%20JALLOW KUNDA _SAINY JALLOW'S FAMILY.webp", video: "img/families/%20JALLOW KUNDA _SAINY JALLOW'S FAMILY.mp4" },
         'compound-021': { name: "Hydara Kunda Sharif Hydara's Family", image: "img/families/HYDARA_KUNDA SHARIF_HYDARA'S FAMILY.webp.webp", video: "img/families/HYDARA_KUNDA SHARIF_HYDARA'S FAMILY.mp4" },
         'compound-035': { name: 'Camara Kunda Village Household', image: 'img/families/camara_kunda_village_hausehold.webp', video: 'img/families/camara_kunda_village hauseholde.mp4' },
         'compound-069': { name: "Njie Kunda Jula Njie's Family", image: "img/families/NJIE KUNDA JULA NJIE'S FAMILy.webp", video: "img/families/NJIE KUNDA JULA NJIE'S FAMILY.mp4" },

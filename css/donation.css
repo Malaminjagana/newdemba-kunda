@@ -1,0 +1,131 @@
+.village-donation {
+    margin: clamp(3rem, 6vw, 5rem) 0;
+    color: var(--heritage-ink);
+}
+
+.village-donation__heading {
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+}
+
+.village-donation__eyebrow {
+    margin-bottom: .65rem;
+    color: var(--heritage-green);
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.village-donation__heading h2 {
+    margin-bottom: .85rem;
+    color: var(--heritage-ink);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+}
+
+.village-donation__heading > p:last-child {
+    margin-bottom: 0;
+    color: var(--heritage-ink);
+    line-height: 1.7;
+}
+
+.village-donation__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.village-donation__card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border: 1px solid rgb(47 79 58 / 14%);
+    border-radius: 1.25rem;
+    background: #fff;
+    box-shadow: 0 14px 36px rgb(31 38 31 / 9%);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.village-donation__card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(47 79 58 / 30%);
+    box-shadow: 0 20px 42px rgb(31 38 31 / 14%);
+}
+
+.village-donation__icon {
+    display: grid;
+    width: 3.75rem;
+    height: 3.75rem;
+    margin-bottom: 1.5rem;
+    place-items: center;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, var(--heritage-green), var(--heritage-olive));
+    box-shadow: 0 8px 18px rgb(47 79 58 / 20%);
+    color: #fff;
+    font-size: 1.6rem;
+}
+
+.village-donation__card h3 {
+    margin-bottom: 1rem;
+    color: var(--heritage-ink);
+    font-size: clamp(1.25rem, 2vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.village-donation__card p {
+    flex: 1 1 auto;
+    margin-bottom: 1.75rem;
+    color: var(--heritage-ink);
+    line-height: 1.75;
+}
+
+.village-donation__button {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    padding: .7rem 1.4rem;
+    border: 1px solid var(--heritage-green);
+    border-radius: 999px;
+    background: var(--heritage-green);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+
+.village-donation__button:disabled {
+    cursor: not-allowed;
+    opacity: .78;
+}
+
+.village-donation__note {
+    max-width: 760px;
+    margin: 1.5rem auto 0;
+    color: var(--heritage-ink);
+    font-size: .9rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 767.98px) {
+    .village-donation__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .village-donation__card,
+    .village-donation__button {
+        transition: none;
+    }
+
+    .village-donation__card:hover {
+        transform: none;
+    }
+}
