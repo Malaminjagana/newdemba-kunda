@@ -533,6 +533,61 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 /*** Village Timeline End ***/
 
+.timeline-archive-cta {
+    width: min(100%, 860px);
+    margin: 2rem auto 0;
+    text-align: center;
+}
+
+.timeline-archive-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    padding: .8rem 1.25rem;
+    border: 1px solid var(--heritage-green);
+    border-radius: .3rem;
+    background: var(--heritage-green);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-decoration: none;
+    transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.timeline-archive-button:hover {
+    background: var(--heritage-olive);
+    color: #fff;
+    box-shadow: 0 .25rem .6rem rgba(31, 38, 31, .2);
+    transform: translateY(-2px);
+}
+
+.timeline-archive-button:focus-visible {
+    outline: 2px solid var(--heritage-gold);
+    outline-offset: 3px;
+}
+
+.timeline-archive-intro {
+    max-width: 680px;
+    margin: .85rem auto 0;
+}
+
+.timeline-archive-intro h3 {
+    margin-bottom: .4rem;
+    color: var(--heritage-green);
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+}
+
+.timeline-archive-intro p {
+    margin: 0;
+    color: #56634f;
+    line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .timeline-archive-button { transition: none; }
+}
+
 
 /*** About Start ***/
 .about a.btn.btn-light:hover {
