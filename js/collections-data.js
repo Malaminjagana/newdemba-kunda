@@ -152,6 +152,7 @@ museumCollections.families.records = museumCollections.families.records.map(func
         'compound-036': { name: 'Sambou Kunda', image: 'img/families/Sambou_kunda.webp', video: 'img/families/Sambou_kunda.mp4' },
         'compound-027': { name: 'Marra Kunda', image: 'img/families/Marra_kunda.webp', video: 'img/families/Marra_kunda.mp4' },
         'compound-019': { name: 'Jabby Kunda Domeh Jabby and Kibilly Jabby Family', image: 'img/families/JABBY KUNDA DOMEH JABBY AND KIBILLY JABBY FAMILY.webp', video: 'img/families/JABBY KUNDA DOMEH JABBY AND KIBILLY JABBY FAMILY.mp4' },
+        'compound-020': { name: "DUKURELLA — KALATO DUKUREH'S FAMILY", image: "img/families/DUKURELLA — KALATO DUKUREH'S FAMILY.webp", video: "img/families/DUKURELLA — KALATO DUKUREH'S FAMILY.mp4" },
         'compound-029': { name: 'Sidibeh Kunda Children of Ndungu Kurubally', image: 'img/families/SIDIBEH KUNDA - CHILDREN OF NDUNGU KURUBALLY.webp', video: 'img/families/SIDIBEH KUNDA - CHILDREN OF NDUNGU KURUBALLY.mp4' },
         'compound-078': { name: "KURUBALLY KUNDA BILAL TENEH'S FAMILY", image: "img/families/KURUBALLY KUNDA_BILAL TENEH'S FAMILY.webp", video: "img/families/KUNDA_BILAL TENEH'S FAMILY.mp4" },
         'compound-075': { name: "KURUBALLY KUNDA DANDA KURUBALLY'S FAMILY", image: "img/families/KURUBALLY KUNDA_DANDA KURUBALLY'S FAMILY.webp", video: "img/families/KURUBALLY KUNDA DANDA KURUBALLY'S FAMILY.mp4" },
