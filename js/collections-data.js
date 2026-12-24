@@ -194,6 +194,7 @@ museumCollections.families.records = museumCollections.families.records.map(func
         'compound-068': { name: 'Singhateh Kunda', image: 'img/families/Singhateh kunda.webp', video: 'img/families/Singhateh kunda.mp4' },
         'compound-042': { name: 'Camara Kunda Next to Numuyel Jaganara', image: 'img/families/CAMARA KUNDA NEXT TO NUMUYEL JAGANARA.webp', video: 'img/families/CAMARA KUNDA NEXT TO NUMUYEL JAGANARA.mp4' },
         'compound-043': { name: 'Touray Kunda Next to Numuyel Jaganara', image: 'img/families/TOURAY KUNDA NEXT TO NUMUYEL JAGANARA.webp', video: 'img/families/TOURAY KUNDA NEXT TO NUMUYEL JAGANARA.mp4' },
+        'compound-039': { name: 'Touray Kunda Jonganou', image: 'img/families/TOURAY KUNDA JONGANOU.webp' },
         'compound-044': { name: 'Simakha Kunda in Jimba', image: 'img/families/SIMAKHA KUNDA IN JIMBA.webp', video: 'img/families/SIMAKHA KUNDA IN JIMBA.mp4' },
         'compound-047': { name: 'Keita Kunda / Konate Kunda — in Jimba', image: 'img/families/KEITA KUNDA : KONATE KUNDA — IN JIMBA.webp', video: 'img/families/KEITA KUNDA : KONATE KUNDA — IN JIMBA.mp4' },
         'compound-079': { name: "Camara Kunda Ali Camara's Family", image: "img/families/CAMARA KUNDA — ALI CAMARA'S FAMILY.webp", video: "img/families/CAMARA KUNDA — ALI CAMARA'S FAMILY.mp4" }
